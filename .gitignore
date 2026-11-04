@@ -1,3 +1,12 @@
+### Temporary files and editor leftovers
+.tmp*
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+
 ### Python
 # Byte-compiled files
 __pycache__/
